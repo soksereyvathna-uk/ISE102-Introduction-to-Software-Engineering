@@ -1,0 +1,14 @@
+C:\Torrens\ISE\Test\ClassTest\ClassTest\bin\Debug\net8.0\ClassTest.exe
+C:\Torrens\ISE\Test\ClassTest\ClassTest\bin\Debug\net8.0\ClassTest.deps.json
+C:\Torrens\ISE\Test\ClassTest\ClassTest\bin\Debug\net8.0\ClassTest.runtimeconfig.json
+C:\Torrens\ISE\Test\ClassTest\ClassTest\bin\Debug\net8.0\ClassTest.dll
+C:\Torrens\ISE\Test\ClassTest\ClassTest\bin\Debug\net8.0\ClassTest.pdb
+C:\Torrens\ISE\Test\ClassTest\ClassTest\obj\Debug\net8.0\ClassTest.GeneratedMSBuildEditorConfig.editorconfig
+C:\Torrens\ISE\Test\ClassTest\ClassTest\obj\Debug\net8.0\ClassTest.AssemblyInfoInputs.cache
+C:\Torrens\ISE\Test\ClassTest\ClassTest\obj\Debug\net8.0\ClassTest.AssemblyInfo.cs
+C:\Torrens\ISE\Test\ClassTest\ClassTest\obj\Debug\net8.0\ClassTest.csproj.CoreCompileInputs.cache
+C:\Torrens\ISE\Test\ClassTest\ClassTest\obj\Debug\net8.0\ClassTest.dll
+C:\Torrens\ISE\Test\ClassTest\ClassTest\obj\Debug\net8.0\refint\ClassTest.dll
+C:\Torrens\ISE\Test\ClassTest\ClassTest\obj\Debug\net8.0\ClassTest.pdb
+C:\Torrens\ISE\Test\ClassTest\ClassTest\obj\Debug\net8.0\ClassTest.genruntimeconfig.cache
+C:\Torrens\ISE\Test\ClassTest\ClassTest\obj\Debug\net8.0\ref\ClassTest.dll

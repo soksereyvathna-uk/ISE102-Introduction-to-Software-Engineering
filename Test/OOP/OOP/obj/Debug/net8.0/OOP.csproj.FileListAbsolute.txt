@@ -1,0 +1,14 @@
+C:\Torrens\ISE\Test\OOP\OOP\obj\Debug\net8.0\OOP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Torrens\ISE\Test\OOP\OOP\obj\Debug\net8.0\OOP.AssemblyInfoInputs.cache
+C:\Torrens\ISE\Test\OOP\OOP\obj\Debug\net8.0\OOP.AssemblyInfo.cs
+C:\Torrens\ISE\Test\OOP\OOP\obj\Debug\net8.0\OOP.csproj.CoreCompileInputs.cache
+C:\Torrens\ISE\Test\OOP\OOP\bin\Debug\net8.0\OOP.exe
+C:\Torrens\ISE\Test\OOP\OOP\bin\Debug\net8.0\OOP.deps.json
+C:\Torrens\ISE\Test\OOP\OOP\bin\Debug\net8.0\OOP.runtimeconfig.json
+C:\Torrens\ISE\Test\OOP\OOP\bin\Debug\net8.0\OOP.dll
+C:\Torrens\ISE\Test\OOP\OOP\bin\Debug\net8.0\OOP.pdb
+C:\Torrens\ISE\Test\OOP\OOP\obj\Debug\net8.0\OOP.dll
+C:\Torrens\ISE\Test\OOP\OOP\obj\Debug\net8.0\refint\OOP.dll
+C:\Torrens\ISE\Test\OOP\OOP\obj\Debug\net8.0\OOP.pdb
+C:\Torrens\ISE\Test\OOP\OOP\obj\Debug\net8.0\OOP.genruntimeconfig.cache
+C:\Torrens\ISE\Test\OOP\OOP\obj\Debug\net8.0\ref\OOP.dll
