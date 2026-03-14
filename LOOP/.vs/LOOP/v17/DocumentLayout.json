@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Torrens\\ISE\\LOOP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{47B12D4F-C712-4883-B8E2-A6541B946337}|Array\\Array.csproj|c:\\torrens\\ise\\loop\\array\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47B12D4F-C712-4883-B8E2-A6541B946337}|Array\\Array.csproj|solutionrelative:array\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FBC956E-5716-40FB-8EE1-752F3AB63EDB}|LOOP\\LOOP.csproj|c:\\torrens\\ise\\loop\\loop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FBC956E-5716-40FB-8EE1-752F3AB63EDB}|LOOP\\LOOP.csproj|solutionrelative:loop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A110B9F5-8744-4F5B-B930-1AC0F9BE0EED}|whileanddo\\whileanddo.csproj|c:\\torrens\\ise\\loop\\whileanddo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A110B9F5-8744-4F5B-B930-1AC0F9BE0EED}|whileanddo\\whileanddo.csproj|solutionrelative:whileanddo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Torrens\\ISE\\LOOP\\Array\\Program.cs",
+              "RelativeDocumentMoniker": "Array\\Program.cs",
+              "ToolTip": "C:\\Torrens\\ISE\\LOOP\\Array\\Program.cs*",
+              "RelativeToolTip": "Array\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-12T23:07:04.44Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Torrens\\ISE\\LOOP\\whileanddo\\Program.cs",
+              "RelativeDocumentMoniker": "whileanddo\\Program.cs",
+              "ToolTip": "C:\\Torrens\\ISE\\LOOP\\whileanddo\\Program.cs",
+              "RelativeToolTip": "whileanddo\\Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAABAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-10T07:57:18.304Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Torrens\\ISE\\LOOP\\LOOP\\Program.cs",
+              "RelativeDocumentMoniker": "LOOP\\Program.cs",
+              "ToolTip": "C:\\Torrens\\ISE\\LOOP\\LOOP\\Program.cs",
+              "RelativeToolTip": "LOOP\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAADUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-10T00:32:11.754Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+C:\Torrens\ISE\LOOP\LOOP\bin\Debug\net8.0\LOOP.exe
+C:\Torrens\ISE\LOOP\LOOP\bin\Debug\net8.0\LOOP.deps.json
+C:\Torrens\ISE\LOOP\LOOP\bin\Debug\net8.0\LOOP.runtimeconfig.json
+C:\Torrens\ISE\LOOP\LOOP\bin\Debug\net8.0\LOOP.dll
+C:\Torrens\ISE\LOOP\LOOP\bin\Debug\net8.0\LOOP.pdb
+C:\Torrens\ISE\LOOP\LOOP\obj\Debug\net8.0\LOOP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Torrens\ISE\LOOP\LOOP\obj\Debug\net8.0\LOOP.AssemblyInfoInputs.cache
+C:\Torrens\ISE\LOOP\LOOP\obj\Debug\net8.0\LOOP.AssemblyInfo.cs
+C:\Torrens\ISE\LOOP\LOOP\obj\Debug\net8.0\LOOP.csproj.CoreCompileInputs.cache
+C:\Torrens\ISE\LOOP\LOOP\obj\Debug\net8.0\LOOP.dll
+C:\Torrens\ISE\LOOP\LOOP\obj\Debug\net8.0\refint\LOOP.dll
+C:\Torrens\ISE\LOOP\LOOP\obj\Debug\net8.0\LOOP.pdb
+C:\Torrens\ISE\LOOP\LOOP\obj\Debug\net8.0\LOOP.genruntimeconfig.cache
+C:\Torrens\ISE\LOOP\LOOP\obj\Debug\net8.0\ref\LOOP.dll

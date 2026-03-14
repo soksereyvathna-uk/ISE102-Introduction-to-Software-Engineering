@@ -1,0 +1,14 @@
+C:\Torrens\ISE\LOOP\whileanddo\bin\Debug\net8.0\whileanddo.exe
+C:\Torrens\ISE\LOOP\whileanddo\bin\Debug\net8.0\whileanddo.deps.json
+C:\Torrens\ISE\LOOP\whileanddo\bin\Debug\net8.0\whileanddo.runtimeconfig.json
+C:\Torrens\ISE\LOOP\whileanddo\bin\Debug\net8.0\whileanddo.dll
+C:\Torrens\ISE\LOOP\whileanddo\bin\Debug\net8.0\whileanddo.pdb
+C:\Torrens\ISE\LOOP\whileanddo\obj\Debug\net8.0\whileanddo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Torrens\ISE\LOOP\whileanddo\obj\Debug\net8.0\whileanddo.AssemblyInfoInputs.cache
+C:\Torrens\ISE\LOOP\whileanddo\obj\Debug\net8.0\whileanddo.AssemblyInfo.cs
+C:\Torrens\ISE\LOOP\whileanddo\obj\Debug\net8.0\whileanddo.csproj.CoreCompileInputs.cache
+C:\Torrens\ISE\LOOP\whileanddo\obj\Debug\net8.0\whileanddo.dll
+C:\Torrens\ISE\LOOP\whileanddo\obj\Debug\net8.0\refint\whileanddo.dll
+C:\Torrens\ISE\LOOP\whileanddo\obj\Debug\net8.0\whileanddo.pdb
+C:\Torrens\ISE\LOOP\whileanddo\obj\Debug\net8.0\whileanddo.genruntimeconfig.cache
+C:\Torrens\ISE\LOOP\whileanddo\obj\Debug\net8.0\ref\whileanddo.dll
